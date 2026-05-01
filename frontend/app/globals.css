@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f3f7fb;
+  --surface: #ffffff;
+  --surface-soft: #eef4ff;
+  --text: #1f2a44;
+  --muted: #60708f;
+  --brand: #1d9bf0;
+  --brand-strong: #127ec6;
+  --accent: #2ec4b6;
+  --accent-strong: #22a698;
+  --ring: #7dd3fc;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply text-slate-800;
+  background:
+    radial-gradient(circle at 10% -10%, rgba(46, 196, 182, 0.18), transparent 35%),
+    radial-gradient(circle at 90% 0%, rgba(29, 155, 240, 0.15), transparent 32%),
+    linear-gradient(180deg, #f8fbff 0%, #f3f7fb 28%, #edf3fa 100%);
+}
+
+@layer components {
+  .btn-primary {
+    @apply rounded-xl border border-sky-500 bg-sky-500 px-4 py-2 font-bold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-sky-600;
+  }
+
+  .btn-secondary {
+    @apply rounded-xl border border-slate-300 bg-white px-4 py-2 font-semibold text-slate-700 transition-all duration-200 hover:border-slate-400 hover:bg-slate-50;
+  }
+
+  .btn-accent {
+    @apply rounded-xl border border-teal-500 bg-teal-500 px-4 py-2 font-bold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-teal-600;
+  }
+
+  .card {
+    @apply rounded-2xl border border-slate-200/80 bg-white/90 shadow-sm backdrop-blur transition-all duration-200 hover:shadow-lg;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-sky-300 focus:border-transparent;
+  }
+}
